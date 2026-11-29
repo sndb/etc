@@ -31,6 +31,7 @@ vim.keymap.set('n', '<Leader>fg', function() Snacks.picker.grep() end, { desc = 
 vim.keymap.set('n', '<Leader>fl', function() Snacks.picker.lines() end, { desc = 'Lines' })
 vim.keymap.set('n', '<Leader>fd', function() Snacks.picker.diagnostics() end, { desc = 'Diagnostics' })
 vim.keymap.set('n', '<Leader>fh', function() Snacks.picker.help() end, { desc = 'Help' })
+vim.keymap.set('n', '<Leader>fm', function() Snacks.picker.man() end, { desc = 'Man' })
 vim.keymap.set('n', '<Leader>fr', function() Snacks.picker.lsp_references() end, { desc = 'References' })
 vim.keymap.set('n', '<Leader>fs', function() Snacks.picker.lsp_symbols() end, { desc = 'Symbols' })
 vim.keymap.set('n', '<Leader>fw', function() Snacks.picker.lsp_workspace_symbols() end, { desc = 'Workspace symbols' })
