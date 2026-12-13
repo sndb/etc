@@ -48,6 +48,7 @@ require('conform').setup({
     javascript = { 'biome' },
     markdown = { 'rumdl' },
     python = { 'ruff_format' },
+    sh = { 'shfmt' },
     sql = { 'pg_format' },
   },
   formatters = {
@@ -58,8 +59,8 @@ require('conform').setup({
 })
 
 -- Colorscheme
-vim.pack.add({ { src = 'https://github.com/catppuccin/nvim', name = 'catppuccin' } })
-vim.cmd.colorscheme('catppuccin-nvim')
+vim.pack.add({ 'https://github.com/miikanissi/modus-themes.nvim' })
+vim.cmd.colorscheme('modus_vivendi')
 
 -- Snacks
 vim.pack.add({ 'https://github.com/folke/snacks.nvim' })
@@ -155,8 +156,11 @@ vim.pack.add({
 local cmp = require('blink.cmp')
 cmp.build():pwait()
 cmp.setup({
+  completion = {
+    menu = { auto_show = false },
+    documentation = { auto_show = true },
+  },
   sources = { default = { 'lsp', 'path', 'buffer' } },
-  completion = { menu = { auto_show = false } },
 })
 
 local exit_snippet = function()
@@ -199,6 +203,7 @@ oil.setup({
   use_default_keymaps = false,
   columns = { 'icon', 'permissions', 'size', 'mtime' },
   view_options = { show_hidden = true },
+  constrain_cursor = 'name',
   watch_for_changes = true,
 })
 

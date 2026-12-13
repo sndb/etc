@@ -1,5 +1,6 @@
 -- Basic
-vim.keymap.set('n', '<Esc>', '<Cmd>noh<CR>', { desc = 'Clear highlighting' })
+local default_cl = vim.fn.maparg('<C-l>', 'n')
+vim.keymap.set('n', '<Esc>', default_cl, { desc = 'Clear highlights and multicursors' })
 vim.keymap.set('n', '<Leader>qq', '<Cmd>qa<CR>', { desc = 'Quit all' })
 vim.keymap.set('n', '<C-s>', '<Cmd>silent! update<CR>', { desc = 'Save file' })
 vim.keymap.set({ 'i', 'x' }, '<C-s>', '<Esc><Cmd>silent! update<CR>', { desc = 'Save file' })

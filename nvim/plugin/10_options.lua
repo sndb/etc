@@ -59,4 +59,5 @@ end
 Config.new_autocmd('DirChanged', nil, print_osc7, 'Notify the host terminal of cwd changes')
 
 -- Highlight on yank.
-Config.new_autocmd('TextYankPost', '*', function() vim.hl.on_yank() end, 'Highlight yanked text')
+Config.new_autocmd('TextYankPost', '*', function() vim.hl.hl_op() end, 'Highlight yanked text')
+Config.new_autocmd('TextPutPost', '*', function() vim.hl.hl_op() end, 'Highlight put text')
