@@ -1,9 +1,8 @@
 -- Basic
-local default_cl = vim.fn.maparg('<C-l>', 'n')
-vim.keymap.set('n', '<Esc>', default_cl, { desc = 'Clear highlights and multicursors' })
+vim.keymap.set('n', '<Esc>', vim.fn.maparg('<C-l>', 'n'), { desc = 'Clear highlights and multicursors' })
 vim.keymap.set('n', '<Leader>qq', '<Cmd>qa<CR>', { desc = 'Quit all' })
-vim.keymap.set('n', '<C-s>', '<Cmd>silent! update<CR>', { desc = 'Save file' })
-vim.keymap.set({ 'i', 'x' }, '<C-s>', '<Esc><Cmd>silent! update<CR>', { desc = 'Save file' })
+vim.keymap.set('n', '<C-s>', '<Cmd>update<CR>', { desc = 'Save file' })
+vim.keymap.set({ 'i', 'x' }, '<C-s>', '<Esc><Cmd>update<CR>', { desc = 'Save file' })
 
 local cd_to_root = function()
   local root = Snacks.git.get_root() or vim.fn.expand('%:p:h')
@@ -44,9 +43,9 @@ vim.keymap.set('n', '<Leader>gd', '<Cmd>DiffviewOpen<CR>', { desc = 'Open Diffvi
 vim.keymap.set('n', '<Leader>gg', '<Cmd>Neogit<CR>', { desc = 'Open Neogit' })
 
 -- Tabs
-vim.keymap.set('n', '<Leader><Tab><Tab>', '<Cmd>tabnew<CR>', { desc = 'New tab' })
-vim.keymap.set('n', '<Leader><Tab>c', '<Cmd>tabclose<CR>', { desc = 'Close tab' })
-vim.keymap.set('n', '<Leader><Tab>o', '<Cmd>tabonly<CR>', { desc = 'Close other tabs' })
+vim.keymap.set('n', '<Leader>tn', '<Cmd>tabnew<CR>', { desc = 'New tab' })
+vim.keymap.set('n', '<Leader>tc', '<Cmd>tabclose<CR>', { desc = 'Close tab' })
+vim.keymap.set('n', '<Leader>to', '<Cmd>tabonly<CR>', { desc = 'Close other tabs' })
 
 -- Buffers
 vim.keymap.set('n', '<Leader>bd', function() Snacks.bufdelete() end, { desc = 'Delete buffer' })
