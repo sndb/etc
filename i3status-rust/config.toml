@@ -1,0 +1,28 @@
+[theme]
+theme = "native"
+
+[[block]]
+block = "keyboard_layout"
+driver = "sway"
+format = " $layout "
+[block.mappings]
+"English (US)" = "EN"
+"Russian (N/A)" = "RU"
+
+[[block]]
+block = "net"
+format = " Net: {$ssid $signal_strength|Wired} "
+format_alt = " IP: {$ip} "
+interval = 5
+
+[[block]]
+block = "sound"
+format = " Vol: {$volume|muted} "
+[[block.click]]
+button = "left"
+cmd = "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+
+[[block]]
+block = "time"
+interval = 1
+format = " $timestamp.datetime(f:'%Y-%m-%d %H:%M:%S') "

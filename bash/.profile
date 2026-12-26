@@ -31,6 +31,12 @@ export VISUAL="$EDITOR"
 export PAGER="less"
 export LESS="iRM"
 
-# google
+# disable google
 export GOSUMDB="off"
 export GOPROXY="direct"
+export GOTOOLCHAIN="local"
+
+# auto-start sway
+if [ -z "$WAYLAND_DISPLAY" ] && [ -n "$XDG_VTNR" ] && [ "$XDG_VTNR" -eq 1 ]; then
+    exec sway --unsupported-gpu
+fi
