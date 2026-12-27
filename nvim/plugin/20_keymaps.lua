@@ -39,7 +39,7 @@ vim.keymap.set('n', '<Leader>zi', function() Snacks.picker.zoxide() end, { desc 
 
 -- Git
 vim.keymap.set('n', '<Leader>gs', function() Snacks.picker.git_status() end, { desc = 'Git status' })
-vim.keymap.set('n', '<Leader>gd', '<Cmd>DiffviewOpen<CR>', { desc = 'Open Diffview' })
+vim.keymap.set('n', '<Leader>gd', '<Cmd>CodeDiff<CR>', { desc = 'Review changes' })
 vim.keymap.set('n', '<Leader>gg', '<Cmd>Neogit<CR>', { desc = 'Open Neogit' })
 
 -- Tabs

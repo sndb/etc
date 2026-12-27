@@ -4,22 +4,27 @@ vim.o.undofile  = true          -- Enable persistent undo
 vim.o.clipboard = 'unnamedplus' -- Always use system clipboard
 
 -- UI
-vim.o.list        = true        -- Show helpful text indicators
-vim.o.pumheight   = 20          -- Make popup menu smaller
-vim.o.pummaxwidth = 100         -- Make popup menu not too wide
-vim.o.signcolumn  = 'yes'       -- Always show signcolumn (less flicker)
-vim.o.splitbelow  = true        -- Horizontal splits will be below
-vim.o.splitright  = true        -- Vertical splits will be to the right
-vim.o.splitkeep   = 'screen'    -- Reduce scroll during window split
-vim.o.scrolloff   = 5           -- Minimum lines above and below cursor
-vim.o.wrap        = false       -- Don't visually wrap lines
-vim.o.linebreak   = true        -- Wrap lines at spaces (if 'wrap' is set)
-vim.o.foldenable  = false       -- Open all folds by default
+vim.o.list          = true      -- Show helpful text indicators
+vim.o.listchars     = 'tab:· ,trail:-,nbsp:+' -- Chars for 'list' mode
+vim.o.pumheight     = 20        -- Make popup menu smaller
+vim.o.pummaxwidth   = 100       -- Make popup menu not too wide
+vim.o.signcolumn    = 'yes'     -- Always show signcolumn (less flicker)
+vim.o.splitbelow    = true      -- Horizontal splits will be below
+vim.o.splitright    = true      -- Vertical splits will be to the right
+vim.o.splitkeep     = 'screen'  -- Reduce scroll during window split
+vim.o.scrolloff     = 5         -- Minimum lines above and below cursor
+vim.o.sidescrolloff = 10        -- Minimum columns to left and right of cursor
+vim.o.wrap          = false     -- Don't visually wrap lines
+vim.o.linebreak     = true      -- Wrap lines at spaces (if 'wrap' is set)
+vim.o.foldenable    = false     -- Open all folds by default
+vim.o.foldmethod    = 'expr'    -- Use 'foldexpr' for folding
+vim.o.foldexpr      = vim.treesitter.foldexpr -- Fold with treesitter
 
 -- Editing
 vim.o.expandtab      = true     -- Convert tabs to spaces
 vim.o.shiftwidth     = 4        -- Use this number of spaces for indentation
 vim.o.tabstop        = 4        -- Show tab as this number of spaces
+vim.o.smartindent    = true     -- Make indenting smart
 vim.o.formatoptions  = 'rqn1j'  -- Improve comment editing
 vim.o.ignorecase     = true     -- Ignore case during search
 vim.o.wildignorecase = true     -- Ignore case when completing file names

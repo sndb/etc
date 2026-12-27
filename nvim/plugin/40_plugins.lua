@@ -127,22 +127,8 @@ gitsigns.setup({
   end
 })
 
--- Diffview
-vim.pack.add({ 'https://github.com/sindrets/diffview.nvim' })
-
-require('diffview').setup({
-  enhanced_diff_hl = true,
-  use_icons = false,
-  keymaps = {
-    view = {
-      ['<C-c>'] = '<Cmd>DiffviewClose<CR>'
-    },
-    file_panel = {
-      ['<C-c>'] = '<Cmd>DiffviewClose<CR>',
-      ['q'] = '<Cmd>DiffviewClose<CR>',
-    },
-  },
-})
+-- CodeDiff
+vim.pack.add({ 'https://github.com/esmuellert/codediff.nvim' })
 
 -- Neogit
 vim.pack.add({ 'https://github.com/neogitorg/neogit' })
@@ -173,6 +159,7 @@ Config.new_autocmd('InsertLeave', nil, exit_snippet, 'Exit the current snippet')
 
 -- Oil
 vim.pack.add({ 'https://github.com/stevearc/oil.nvim' })
+vim.pack.add({ 'https://github.com/malewicz1337/oil-git.nvim' })
 
 local oil = require('oil')
 oil.setup({
