@@ -151,4 +151,7 @@ bar {
     status_command i3status-rs ~/.config/i3status-rust/config.toml
 }
 
+# Window rules
+for_window [class="Pinentry-gtk"] floating enable
+
 include /etc/sway/config.d/*
