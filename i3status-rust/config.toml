@@ -1,6 +1,20 @@
 [theme]
 theme = "native"
 
+[icons]
+icons = "emoji"
+
+[[block]]
+block = "music"
+player = "mpv"
+format = "{ $combo.str(max_w:50,rot_interval:0.2,rot_separator:'    ') $play |}"
+
+[[block]]
+block = "custom"
+command = "~/.local/bin/weather"
+hide_when_empty = true
+interval = 600
+
 [[block]]
 block = "keyboard_layout"
 driver = "sway"
